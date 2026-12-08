@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.benchmarks/
+
+# Node (MXC is installed globally, never here)
+node_modules/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+credentials.json
+
+# OS
+.DS_Store
